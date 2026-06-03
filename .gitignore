@@ -1,0 +1,8 @@
+node_modules/
+dist/
+vocab.db
+uploads/*.csv
+.env
+vocab.db-shm
+vocab.db-wal
+docs/
